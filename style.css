@@ -1,0 +1,180 @@
+/* GENERAL WEBSITE DESIGN */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+/* SCHOOL HEADER */
+
+header {
+    background-color: #082b59;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* NAVIGATION MENU */
+
+nav {
+    background-color: #f39c12;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #082b59;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+    background: linear-gradient(
+        rgba(8, 43, 89, 0.75),
+        rgba(8, 43, 89, 0.75)
+    );
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.welcome h2 {
+    font-size: 32px;
+}
+
+.welcome p {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+/* BUTTON */
+
+button {
+    background-color: #f39c12;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d68910;
+}
+
+/* OTHER SECTIONS */
+
+section:not(.welcome) {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #082b59;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #082b59;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+/* SCHOOL HEADER WITH LOGO */
+
+.school-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.school-logo {
+    width: 180px;
+    height: 130px;
+    object-fit: contain;
+    display: block;
+}
+/* SCHOOL BUILDING PICTURE */
+
+.school-picture {
+    width: 80%;
+    max-width: 750px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+/* SCHOOL GALLERY */
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.gallery img {
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* MOBILE PHONE DESIGN */
+
+@media (max-width: 600px) {
+
+    .school-header {
+        flex-direction: column;
+    }
+
+    .school-picture {
+        width: 100%;
+        height: 220px;
+    }
+
+    .gallery img {
+        width: 100%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}.school-building {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    display: block;
+    margin: 20px auto;
